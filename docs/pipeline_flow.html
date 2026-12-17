@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sentence Classification &amp; Embedded Recovery - Pipeline Flow</title>
+<style>
+  :root { --llm:#fde2c8; --llm-b:#d9822b; --code:#d6e8fb; --code-b:#2f6fb3; --data:#e8e8e8; --data-b:#777; --out:#d8f0d8; --out-b:#3a8a3a; }
+  body { font-family: Segoe UI, Arial, sans-serif; margin: 24px; background:#fafafa; color:#222; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  .sub { color:#555; margin-bottom: 14px; }
+  .legend { display:flex; gap:16px; flex-wrap:wrap; margin-bottom:20px; font-size:13px; }
+  .legend span { display:inline-flex; align-items:center; gap:6px; }
+  .sw { width:16px; height:16px; border-radius:3px; border:2px solid; display:inline-block; }
+  .flow { max-width: 1150px; margin: 0 auto; display:flex; flex-direction:column; align-items:center; }
+  .box { width: 560px; max-width:100%; box-sizing:border-box; padding:10px 14px; border-radius:8px; border:2px solid; position:relative; }
+  .box h3 { margin:0 0 4px; font-size:15px; }
+  .box p, .box li { margin:2px 0; font-size:13px; line-height:1.35; }
+  .box ul { margin:4px 0 0 18px; padding:0; }
+  .tag { position:absolute; top:-10px; right:10px; font-size:11px; font-weight:700; padding:1px 8px; border-radius:10px; color:#fff; }
+  .llm { background:var(--llm); border-color:var(--llm-b); } .llm .tag { background:var(--llm-b); }
+  .code { background:var(--code); border-color:var(--code-b); } .code .tag { background:var(--code-b); }
+  .data { background:var(--data); border-color:var(--data-b); } .data .tag { background:var(--data-b); }
+  .out  { background:var(--out); border-color:var(--out-b); } .out .tag { background:var(--out-b); }
+  .arrow { display:flex; flex-direction:column; align-items:center; height:34px; justify-content:center; font-size:12px; color:#444; }
+  .arrow::before { content:""; width:2px; flex:1; background:#444; }
+  .arrow::after { content:""; border:6px solid transparent; border-top:9px solid #444; border-bottom:0; }
+  .arrow b { background:#fafafa; padding:0 6px; position:absolute; transform:translateX(70px); }
+  .branch { display:flex; gap:28px; width:100%; justify-content:center; align-items:flex-start; }
+  .col { display:flex; flex-direction:column; align-items:center; flex:1; max-width:560px; min-width:0; }
+  .loop { position:relative; width:100%; box-sizing:border-box; display:flex; flex-direction:column; align-items:center;
+          border:2px dashed; border-radius:14px; padding:26px 44px 12px 44px; margin:14px 0 4px; }
+  .loop > .lbl { position:absolute; top:-11px; left:14px; font-size:12px; font-weight:700; padding:1px 10px; border-radius:10px; color:#fff; }
+  .loop::after { content:""; position:absolute; right:14px; top:22px; bottom:22px; width:16px; border:2px solid; border-left:0; border-radius:0 10px 10px 0; }
+  .loop::before { content:""; position:absolute; right:26px; top:16px; border:6px solid transparent; border-right:9px solid; border-left:0; }
+  .loop > .rt { position:absolute; right:-2px; top:50%; transform:translate(50%,-50%) rotate(90deg); font-size:11px; background:#fafafa; padding:0 6px; white-space:nowrap; color:#333; }
+  .L1 { border-color:#8a4fbf; } .L1 > .lbl { background:#8a4fbf; } .L1::after { border-color:#8a4fbf; } .L1::before { border-right-color:#8a4fbf; }
+  .L2 { border-color:#d9822b; } .L2 > .lbl { background:#d9822b; } .L2::after { border-color:#d9822b; } .L2::before { border-right-color:#d9822b; }
+  .L3 { border-color:#c0392b; } .L3 > .lbl { background:#c0392b; } .L3::after { border-color:#c0392b; } .L3::before { border-right-color:#c0392b; }
+  .L4 { border-color:#2f6fb3; } .L4 > .lbl { background:#2f6fb3; } .L4::after { border-color:#2f6fb3; } .L4::before { border-right-color:#2f6fb3; }
+  .L5 { border-color:#3a8a3a; } .L5 > .lbl { background:#3a8a3a; } .L5::after { border-color:#3a8a3a; } .L5::before { border-right-color:#3a8a3a; }
+  .loop .box { max-width:100%; }
+  .col .box { width:100%; }
+  .col-title { font-weight:700; font-size:13px; margin-bottom:2px; }
+  .yes { color:#a33; } .no { color:#2a7a2a; }
+  .join { height:2px; background:#444; width:70%; margin:0 auto; }
+  .note { max-width:980px; margin:26px auto 0; font-size:13px; background:#fff; border:1px solid #ddd; border-radius:8px; padding:12px 16px; }
+  .note h3 { margin:0 0 6px; font-size:15px; }
+  table { border-collapse:collapse; width:100%; font-size:13px; }
+  th, td { border:1px solid #ddd; padding:5px 8px; text-align:left; vertical-align:top; }
+  th { background:#f0f0f0; }
+</style>
+</head>
+<body>
+<h1>Sentence Classification &amp; Embedded Recovery - Pipeline Flow</h1>
+<div class="sub">Source: Bluexech GenAI Engineer Assessment v3. Two-agent pipeline on fixed, pre-segmented utterances. No text correction, no re-segmentation.</div>
+
+<div class="legend">
+  <span><i class="sw" style="background:var(--llm);border-color:var(--llm-b)"></i> LLM call (model decides)</span>
+  <span><i class="sw" style="background:var(--code);border-color:var(--code-b)"></i> Our code (deterministic decision / generation)</span>
+  <span><i class="sw" style="background:var(--data);border-color:var(--data-b)"></i> Data / file</span>
+  <span><i class="sw" style="background:var(--out);border-color:var(--out-b)"></i> Output / result</span>
+</div>
+
+<div class="flow">
+
+<div class="loop L1"><span class="lbl">LOOP 1 (outer): for each pack A, B, C</span><span class="rt">next pack</span>
+
+  <div class="box data"><span class="tag">DATA</span>
+    <h3>1. Input: pack["utterances"]</h3>
+    <p>List of {id, sentence} from fixtures/eval_pack_a/b/c.json (15 / 59 / 51 utterances).</p>
+    <p>ground_truth is NOT given to the pipeline; it is used only by eval.py.</p>
+  </div>
+  <div class="arrow"></div>
+
+  <div class="loop L2"><span class="lbl">LOOP 2: for each batch of utterances (batch size N, thread pool)</span><span class="rt">next batch</span>
+
+  <div class="box code"><span class="tag">OUR CODE</span>
+    <h3>2. Orchestrator: classify_utterances()</h3>
+    <ul>
+      <li>Once at the start: fixes the input order and ID list (1:1 contract; no re-segmentation).</li>
+      <li>Once at the start: splits utterances into batches, e.g. pack B: 59 utterances with batch size 10 = batches of 10, 10, 10, 10, 10, 9.</li>
+      <li><b>Every loop iteration:</b> takes the next batch and sends it down to step 3 (batches may run in parallel threads; results are merged thread-safely).</li>
+      <li>When the last batch is finished, the loop ends and the merged results go on.</li>
+      <li>Never edits or normalizes the sentence text.</li>
+    </ul>
+  </div>
+  <div class="arrow"></div>
+
+  <div class="loop L3"><span class="lbl">LOOP 3: retry on HTTP 429</span><span class="rt">wait, retry</span>
+  <div class="box llm"><span class="tag">LLM - Agent 1</span>
+    <h3>3. Classifier agent (batch) - runs on EVERY utterance</h3>
+    <p>Prompt: prompts/classifier_system.md. Output JSON: [{id, classification, explanation}].</p>
+    <p>Labels: Simple, Compound, Complex, Compound-complex, Incomplete. Ambiguous case: best label; Incomplete only if no clause is fully recoverable.</p>
+    <p>Wrapped by code: retry with exponential backoff on HTTP 429.</p>
+  </div>
+  <div class="box code" style="margin-top:8px"><span class="tag">OUR CODE - DECISION</span>
+    <p><b>429 received?</b> yes: sleep 1s, 2s, 4s, 8s... (exponential backoff, max retries) and call again (loop back). No: continue. Other errors: fail clearly, never drop rows silently.</p>
+  </div>
+  </div>
+  <div class="arrow"></div>
+
+  <div class="loop L4"><span class="lbl">LOOP 4: while IDs are missing (bounded attempts)</span><span class="rt">check again</span>
+
+  <div class="box code"><span class="tag">OUR CODE</span>
+    <h3>4. Validate Classifier output</h3>
+    <ul>
+      <li>Parse JSON, normalize label case (Compound-Complex = compound-complex).</li>
+      <li>Compare returned IDs with input IDs; drop unknown/duplicate IDs.</li>
+      <li>Fewer items than input? -> find missing IDs.</li>
+    </ul>
+  </div>
+  <div class="arrow"></div>
+
+  <div class="box llm"><span class="tag">LLM - Agent 1 (retry)</span>
+    <h3>5. Re-submit missing IDs individually</h3>
+    <p>Only if step 4 found missing IDs. Same Classifier prompt, one utterance per call (with 429 backoff). After this, go back to step 4 and check again; stop when no ID is missing or the attempt limit is reached (then fail loudly).</p>
+  </div>
+  </div>
+  </div>
+  <div class="arrow"><b>all batches done</b></div>
+
+  <div class="box code"><span class="tag">OUR CODE - DECISION</span>
+    <h3>6. Router: classification == "Incomplete" ?</h3>
+    <p>Routing is enforced in code, never left to the model. Embedded agent is called only for utterances where the Classifier returned Incomplete.</p>
+  </div>
+
+  <div class="branch" style="margin-top:10px">
+    <div class="col">
+      <div class="col-title no">NO (Simple / Compound / Complex / Compound-complex)</div>
+      <div class="arrow"></div>
+      <div class="box code"><span class="tag">OUR CODE</span>
+        <h3>7a. Keep Classifier label</h3>
+        <p>final_classification = classifier_classification.</p>
+        <p>embedded_used = false; agent_path = ["classifier"].</p>
+        <p>Embedded agent is never invoked (verified in tests/logs).</p>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="col-title yes">YES (Incomplete)</div>
+      <div class="arrow"></div>
+      <div class="loop L5" style="padding-left:30px;padding-right:38px"><span class="lbl">LOOP 5: for each Incomplete utterance (once each, no recursion)</span><span class="rt">next Incomplete</span>
+      <div class="box llm"><span class="tag">LLM - Agent 2</span>
+        <h3>7b. Embedded sentence agent</h3>
+        <p>Prompt: prompts/embedded_system.md. Looks for an embedded, recoverable complete clause inside the fragment (as written, no fixes).</p>
+        <p>Output JSON: {id, embedded_sentence, classification, found: true|false}.</p>
+        <p>Multiple embeddings: highest complexity wins (Compound-complex &gt; Complex &gt; Compound &gt; Simple). No recursion.</p>
+      </div>
+      <div class="arrow"></div>
+      <div class="box code"><span class="tag">OUR CODE - DECISION</span>
+        <h3>8b. Deterministic merge</h3>
+        <ul>
+          <li>found = true and a valid non-Incomplete label: final = embedded label (Incomplete discarded).</li>
+          <li>found = false: final stays Incomplete.</li>
+          <li>Several embeddings: code keeps the highest-complexity label.</li>
+          <li>embedded_used = true; agent_path = ["classifier", "embedded"].</li>
+        </ul>
+      </div>
+      <p style="font-size:12px;margin:6px 0 0">Each Embedded call also has the 429 retry loop (same as Loop 3). The Embedded agent runs exactly once per utterance and never calls itself.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="join" style="margin-top:12px"></div>
+  <div class="arrow"></div>
+
+  <div class="box code"><span class="tag">OUR CODE</span>
+    <h3>9. Assemble results + 1:1 coverage check</h3>
+    <p>Every input id appears exactly once, in input order, no silent drops. Each row: {id, sentence, final_classification, classifier_classification, embedded_used, agent_path}.</p>
+  </div>
+  <div class="arrow"></div>
+
+  <div class="box out"><span class="tag">OUTPUT</span>
+    <h3>10. predictions_eval_pack_*.json</h3>
+    <p>[{id, final_classification}] for each of the three packs.</p>
+  </div>
+</div>
+  <div class="arrow"><b>all packs done</b></div>
+
+  <div class="box code"><span class="tag">OUR CODE - DECISION</span>
+    <h3>11. eval.py (compares with ground_truth)</h3>
+    <p>Per-pack accuracy = correct final labels / total. Prints a table (+ optional confusion matrix; suggested extra column: used Embedded agent).</p>
+    <p>Exit code is non-zero if any pack is below 80%.</p>
+    <p><b>Also saves eval_results.json</b> (our addition, not required by the assessment): per pack accuracy, correct / total counts and pass/fail. Used by run_all.py and the error analysis.</p>
+  </div>
+  <div class="arrow"></div>
+
+  <div class="box out"><span class="tag">RESULT</span>
+    <h3>12. Pass / Fail</h3>
+    <p>Acceptance: every pack &ge; 80%, 1:1 id coverage, routing verified. Interview invite: &ge; 170 / 250 points.</p>
+    <p>run_all.py runs tests + eval end to end.</p>
+  </div>
+</div>
+
+<div class="note">
+  <h3>All loops in the process</h3>
+  <table>
+    <tr><th>Loop</th><th>Repeats over</th><th>Stops when</th></tr>
+    <tr><td>1 (purple) - packs</td><td>Pack A, then B, then C: run steps 1-10 for each, then eval.py on each predictions file</td><td>All three packs processed</td></tr>
+    <tr><td>2 (orange) - batches</td><td>Batches of utterances sent to the Classifier (can run in parallel threads; results merged thread-safely)</td><td>Every utterance has been in a batch</td></tr>
+    <tr><td>3 (red) - 429 retry</td><td>The same API call, with exponential backoff (also used for Embedded calls)</td><td>Call succeeds, or max retries reached</td></tr>
+    <tr><td>4 (blue) - missing IDs</td><td>Re-submit IDs the Classifier skipped, one by one, then re-check</td><td>No missing IDs, or attempt limit reached</td></tr>
+    <tr><td>5 (green) - Incomplete rows</td><td>Each utterance routed to the Embedded agent</td><td>All Incomplete rows handled (each exactly once)</td></tr>
+  </table>
+</div>
+
+<div class="note">
+  <h3>Where the LLM is used vs. where our code decides</h3>
+  <table>
+    <tr><th>Step</th><th>Who</th><th>What</th></tr>
+    <tr><td>Classifier agent (3, 5)</td><td>LLM</td><td>Assigns one of five labels + explanation to each utterance.</td></tr>
+    <tr><td>Embedded agent (7b)</td><td>LLM</td><td>Finds an embedded complete clause inside an Incomplete fragment and labels it.</td></tr>
+    <tr><td>Batching, retry/backoff on 429, JSON validation, missing-ID recovery</td><td>Our code</td><td>Reliability and 1:1 coverage.</td></tr>
+    <tr><td>Routing (6)</td><td>Our code</td><td>Embedded runs only if Classifier said Incomplete.</td></tr>
+    <tr><td>Merge (8b) and final label</td><td>Our code</td><td>Rules 3-6 implemented deterministically (found -&gt; embedded label, else Incomplete; highest complexity wins).</td></tr>
+    <tr><td>Eval and pass/fail (11-12)</td><td>Our code</td><td>Accuracy per pack, 80% gate, exit code.</td></tr>
+  </table>
+  <p style="margin-top:8px"><b>Open point:</b> the source document has blanks in routing rules 5-6 (rule 6 reads only "Embedded does not"). Rule 6 is assumed to be the no-recursion rule; to be confirmed.</p>
+</div>
+</body>
+</html>
