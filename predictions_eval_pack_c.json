@@ -1,0 +1,525 @@
+[
+  {
+    "id": "eval_pack_c_001",
+    "sentence": "What? What do you want me to say?",
+    "final_classification": "Simple",
+    "classifier_classification": "Simple",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_002",
+    "sentence": "Okay. So in the future, I'm planning to, like, get, like, a lot of money, help about my family so that they can pay rent and so that they can get like a nice house, get them a nice car, try to get a girlfriend, try to meet new people and trying to like accomplish new goals that I'm trying to plan. I'm planning to do.",
+    "final_classification": "Compound-complex",
+    "classifier_classification": "Compound-complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_003",
+    "sentence": "Like what would be my career? Oh my career? I want to be a lawyer when I grow up.",
+    "final_classification": "Compound-complex",
+    "classifier_classification": "Compound-complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_004",
+    "sentence": "I want to be a lawyer because I want to help out people who are having trouble with defending themselves, because it was like people who need help on what their basically having trouble with. I can like, step in and help them out.",
+    "final_classification": "Compound-complex",
+    "classifier_classification": "Compound-complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_005",
+    "sentence": "Yeah, I want to help people.",
+    "final_classification": "Simple",
+    "classifier_classification": "Simple",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_006",
+    "sentence": "And so that they don't get, like, in jail, 'cause I don't want people I don't want to see people getting in jail, because I have like, two abusive dad's that have gone to jail and I don't want that happening to other people too.",
+    "final_classification": "Compound-complex",
+    "classifier_classification": "Compound-complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_007",
+    "sentence": "Two people in my life that went to jail, yeah.",
+    "final_classification": "Incomplete",
+    "classifier_classification": "Incomplete",
+    "embedded_used": true,
+    "agent_path": [
+      "classifier",
+      "embedded"
+    ]
+  },
+  {
+    "id": "eval_pack_c_008",
+    "sentence": "Yeah, it means like your reason is like, actually, no, can you explain it to me?",
+    "final_classification": "Compound",
+    "classifier_classification": "Compound",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_009",
+    "sentence": "I'm eleven.",
+    "final_classification": "Simple",
+    "classifier_classification": "Simple",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_010",
+    "sentence": "Like, who are my friends?",
+    "final_classification": "Simple",
+    "classifier_classification": "Simple",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_011",
+    "sentence": "Okay, so I have like a bunch of friends.",
+    "final_classification": "Simple",
+    "classifier_classification": "Simple",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_012",
+    "sentence": "I had like a massive amount of friends in second grade.",
+    "final_classification": "Simple",
+    "classifier_classification": "Simple",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_013",
+    "sentence": "But I'll tell you the friends I know.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_014",
+    "sentence": "So, I have one named Eric, Fairdun, Eson.",
+    "final_classification": "Simple",
+    "classifier_classification": "Simple",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_015",
+    "sentence": "Do you know the kid?",
+    "final_classification": "Simple",
+    "classifier_classification": "Simple",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_016",
+    "sentence": "that the one that I invited to play connect four?",
+    "final_classification": "Incomplete",
+    "classifier_classification": "Incomplete",
+    "embedded_used": true,
+    "agent_path": [
+      "classifier",
+      "embedded"
+    ]
+  },
+  {
+    "id": "eval_pack_c_017",
+    "sentence": "That was Fardun.",
+    "final_classification": "Simple",
+    "classifier_classification": "Simple",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_018",
+    "sentence": "Eson, Ion, Daniel, Tachi, D, Emanuel, Anthony and so on.",
+    "final_classification": "Incomplete",
+    "classifier_classification": "Incomplete",
+    "embedded_used": true,
+    "agent_path": [
+      "classifier",
+      "embedded"
+    ]
+  },
+  {
+    "id": "eval_pack_c_019",
+    "sentence": "I have a bunch of friends.",
+    "final_classification": "Simple",
+    "classifier_classification": "Simple",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_020",
+    "sentence": "Like, I have my, this is a Christian one, Alejandro. Caleb, Caleb, yeah, Caleb.",
+    "final_classification": "Simple",
+    "classifier_classification": "Simple",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_021",
+    "sentence": "I think that's it.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_022",
+    "sentence": "But in second grade, I don't remember, but I have a bunch of friends in second grade.",
+    "final_classification": "Compound",
+    "classifier_classification": "Compound",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_023",
+    "sentence": "I had Eucep in the first and second grade.",
+    "final_classification": "Simple",
+    "classifier_classification": "Simple",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_024",
+    "sentence": "No, I think they're just like most on playing video games.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_025",
+    "sentence": "They don't really like, talk about their future.",
+    "final_classification": "Simple",
+    "classifier_classification": "Simple",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_026",
+    "sentence": "They just really like playing video games at night.",
+    "final_classification": "Simple",
+    "classifier_classification": "Simple",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_027",
+    "sentence": "They just told me what they want to be when they grow up and that's it.",
+    "final_classification": "Compound-complex",
+    "classifier_classification": "Compound-complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_028",
+    "sentence": "But they never told me anything about what their future is.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_029",
+    "sentence": "No. They don't they do homework, but we don't really study together since we don't live together.",
+    "final_classification": "Compound-complex",
+    "classifier_classification": "Compound-complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_030",
+    "sentence": "But I do. Yeah.",
+    "final_classification": "Simple",
+    "classifier_classification": "Simple",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_031",
+    "sentence": "Well, first, for starters, I do math, reading, and in case if I missed out something I double check on both of those things. And to make sure that I'm correct I like I said in the beginning, I double check to see my answers are correct, and if they're not, then I can just change it.",
+    "final_classification": "Compound-complex",
+    "classifier_classification": "Compound-complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_032",
+    "sentence": "Yeah, because not everyone is perfect.",
+    "final_classification": "Incomplete",
+    "classifier_classification": "Incomplete",
+    "embedded_used": true,
+    "agent_path": [
+      "classifier",
+      "embedded"
+    ]
+  },
+  {
+    "id": "eval_pack_c_033",
+    "sentence": "If I fail and I change something?",
+    "final_classification": "Compound",
+    "classifier_classification": "Incomplete",
+    "embedded_used": true,
+    "agent_path": [
+      "classifier",
+      "embedded"
+    ]
+  },
+  {
+    "id": "eval_pack_c_034",
+    "sentence": "Double check.",
+    "final_classification": "Simple",
+    "classifier_classification": "Simple",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_035",
+    "sentence": "Thank you, really appreciate it.",
+    "final_classification": "Compound",
+    "classifier_classification": "Compound",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_036",
+    "sentence": "Yeah, most definitely.",
+    "final_classification": "Incomplete",
+    "classifier_classification": "Incomplete",
+    "embedded_used": true,
+    "agent_path": [
+      "classifier",
+      "embedded"
+    ]
+  },
+  {
+    "id": "eval_pack_c_040",
+    "sentence": "I think I want to go to Harvard or UCLA.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_042",
+    "sentence": "Wow. It's like a really good school, and I also know about Stanford, too. Stanford also.",
+    "final_classification": "Compound",
+    "classifier_classification": "Compound",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_043",
+    "sentence": "No, I don't know about that.",
+    "final_classification": "Simple",
+    "classifier_classification": "Simple",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_045",
+    "sentence": "Princeton?",
+    "final_classification": "Incomplete",
+    "classifier_classification": "Incomplete",
+    "embedded_used": true,
+    "agent_path": [
+      "classifier",
+      "embedded"
+    ]
+  },
+  {
+    "id": "eval_pack_c_072",
+    "sentence": "Okay, so my first plans in Ditmas when I get there, is that first thing I'm gonna do is I'm gonna try to make new friends, study a lot more than I've been studying here. Like, like the stuff that you that you've been saying, like study cards, double checking, stuff like that.",
+    "final_classification": "Complex",
+    "classifier_classification": "Incomplete",
+    "embedded_used": true,
+    "agent_path": [
+      "classifier",
+      "embedded"
+    ]
+  },
+  {
+    "id": "eval_pack_c_073",
+    "sentence": "And my other plans are going to be to get interactive with more other stuff than just making friends because sometimes I'm usually like quiet, but I want to change that when I go to Ditmas. I want to be like, like more raising my hand, like, like getting to like do more stuff than just that.",
+    "final_classification": "Compound-complex",
+    "classifier_classification": "Compound-complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_074",
+    "sentence": "And my other plans is that I want to,",
+    "final_classification": "Incomplete",
+    "classifier_classification": "Incomplete",
+    "embedded_used": true,
+    "agent_path": [
+      "classifier",
+      "embedded"
+    ]
+  },
+  {
+    "id": "eval_pack_c_075",
+    "sentence": "I want to try to see if I can.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_076",
+    "sentence": "Oh, if I can't, like, have a glow up, like, change, like, like the way I'm in right now, I want to change that.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_077",
+    "sentence": "Yeah, my presence.",
+    "final_classification": "Incomplete",
+    "classifier_classification": "Incomplete",
+    "embedded_used": true,
+    "agent_path": [
+      "classifier",
+      "embedded"
+    ]
+  },
+  {
+    "id": "eval_pack_c_078",
+    "sentence": "Yeah, I want to change my presence.",
+    "final_classification": "Simple",
+    "classifier_classification": "Simple",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_079",
+    "sentence": "And yeah, I think that's it.",
+    "final_classification": "Simple",
+    "classifier_classification": "Simple",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_c_080",
+    "sentence": "Yeah, because some people are like distracting.",
+    "final_classification": "Simple",
+    "classifier_classification": "Incomplete",
+    "embedded_used": true,
+    "agent_path": [
+      "classifier",
+      "embedded"
+    ]
+  },
+  {
+    "id": "eval_pack_c_081",
+    "sentence": "Because that's our childhood stuff.",
+    "final_classification": "Simple",
+    "classifier_classification": "Incomplete",
+    "embedded_used": true,
+    "agent_path": [
+      "classifier",
+      "embedded"
+    ]
+  },
+  {
+    "id": "eval_pack_c_082",
+    "sentence": "Yeah, really good.",
+    "final_classification": "Incomplete",
+    "classifier_classification": "Incomplete",
+    "embedded_used": true,
+    "agent_path": [
+      "classifier",
+      "embedded"
+    ]
+  }
+]

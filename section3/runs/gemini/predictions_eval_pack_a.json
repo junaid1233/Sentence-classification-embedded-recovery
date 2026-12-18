@@ -1,0 +1,156 @@
+[
+  {
+    "id": "eval_pack_a_001",
+    "sentence": "Well, why personality and its transformations?",
+    "final_classification": "Incomplete",
+    "classifier_classification": "Incomplete",
+    "embedded_used": true,
+    "agent_path": [
+      "classifier",
+      "embedded"
+    ]
+  },
+  {
+    "id": "eval_pack_a_002",
+    "sentence": "Well, because people are something, and they're also becoming something.",
+    "final_classification": "Compound",
+    "classifier_classification": "Compound",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_a_003",
+    "sentence": "And so, if you want to understand personality, you have to understand it as a state and as a transformative process.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_a_004",
+    "sentence": "And of those two, probably, the transformative process is most relevant, because the transformative process is essentially equivalent to consciousness, and there's nothing that's more emblematic of what a human being is than the process of consciousness.",
+    "final_classification": "Compound-complex",
+    "classifier_classification": "Compound-complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_a_005",
+    "sentence": "So personality and its transformations, state and process, why a clinical introduction?",
+    "final_classification": "Incomplete",
+    "classifier_classification": "Incomplete",
+    "embedded_used": true,
+    "agent_path": [
+      "classifier",
+      "embedded"
+    ]
+  },
+  {
+    "id": "eval_pack_a_006",
+    "sentence": "Well, some people who teach personality are also social psychologists, and a smaller minority, are clinical psychologists, and I'm a clinical psychologist, and so I got interested in personality, through clinical psychology, rather than the reverse.",
+    "final_classification": "Compound",
+    "classifier_classification": "Compound",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_a_007",
+    "sentence": "So I'm interested in understanding personality as it pertains to mental health or, or even flourishing.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_a_008",
+    "sentence": "You might say, as opposed to psychopathology and hell that accompanies mental illness.",
+    "final_classification": "Incomplete",
+    "classifier_classification": "Incomplete",
+    "embedded_used": true,
+    "agent_path": [
+      "classifier",
+      "embedded"
+    ]
+  },
+  {
+    "id": "eval_pack_a_009",
+    "sentence": "And so, that's the rationale for the clinical approach.",
+    "final_classification": "Simple",
+    "classifier_classification": "Simple",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_a_010",
+    "sentence": "So, and that means that what will cover, in some ways, is more theoretical, it might be the case for people who are trained more purely empirically, or from the social perspective.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_a_011",
+    "sentence": "I'm very interested in the philosophical approaches to religious and philosophical approaches to personality, as well as the scientific approaches, and I think they're reconcilable.",
+    "final_classification": "Compound",
+    "classifier_classification": "Compound",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_a_012",
+    "sentence": "So, one of the experiences you might have, if you train as a clinical psychologist, going to be depending on the school that you attend, is that the psychoanalytic types, who are increasingly rare, are set against the behaviorist and more physiological types, or vice versa.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_a_013",
+    "sentence": "The behaviors are set against the psychoanalysts, but from my perspective, they're just viewing the same set of phenomena from different perspectives, and one of the things that I'm going to help you appreciate is the hierarchical nature of personality.",
+    "final_classification": "Compound-complex",
+    "classifier_classification": "Compound-complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_a_014",
+    "sentence": "The fact that it can be analyzed at multiple levels, that there's some apparent internal contradiction, depending on where you start, depending at what level at which you approach the problem, but that those contradictions are more apparent than real.",
+    "final_classification": "Incomplete",
+    "classifier_classification": "Incomplete",
+    "embedded_used": true,
+    "agent_path": [
+      "classifier",
+      "embedded"
+    ]
+  },
+  {
+    "id": "eval_pack_a_015",
+    "sentence": "So I'll endeavor to provide you with something approximating a coherent and complete description of personality, lacking in detail as all forms of knowledge are but one that will allow you to reconcile the findings of the more empirical biologists lets say and behaviorists with the more abstract psychoanalytic thinkers and the phenomenologists.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  }
+]

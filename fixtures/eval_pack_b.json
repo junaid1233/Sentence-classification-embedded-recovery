@@ -1,0 +1,541 @@
+{
+  "pack_id": "eval_pack_b",
+  "description": "Child picture-description (disfluency, Incomplete-heavy)",
+  "sentence_count": 59,
+  "max_prompt_examples_allowed": 17,
+  "utterances": [
+    {
+      "id": "eval_pack_b_001",
+      "sentence": "The dog is dirty because he went in the mud."
+    },
+    {
+      "id": "eval_pack_b_002",
+      "sentence": "The girl is putting the water because the dog was dirty."
+    },
+    {
+      "id": "eval_pack_b_003",
+      "sentence": "She washed the dog and cleaned himself no, cleaned the dog."
+    },
+    {
+      "id": "eval_pack_b_004",
+      "sentence": "The dog was clean and no mud."
+    },
+    {
+      "id": "eval_pack_b_005",
+      "sentence": "The bear no the bees chase the bear because he touched the honey."
+    },
+    {
+      "id": "eval_pack_b_006",
+      "sentence": "The bear see the bees because he wants to see it."
+    },
+    {
+      "id": "eval_pack_b_007",
+      "sentence": "The bear climb and and the bee."
+    },
+    {
+      "id": "eval_pack_b_008",
+      "sentence": "The bee eats the honey and he is hungry."
+    },
+    {
+      "id": "eval_pack_b_009",
+      "sentence": "The bee chased the bear because he touched the honey."
+    },
+    {
+      "id": "eval_pack_b_010",
+      "sentence": "The girl is teeth is clean because she brushes teeth."
+    },
+    {
+      "id": "eval_pack_b_011",
+      "sentence": "The girl was brushing her teeth before he put his water."
+    },
+    {
+      "id": "eval_pack_b_012",
+      "sentence": "The girl was clean and and brush his teeth."
+    },
+    {
+      "id": "eval_pack_b_013",
+      "sentence": "The snowman was done because it was ready."
+    },
+    {
+      "id": "eval_pack_b_014",
+      "sentence": "The girl is rolling a snowman after she put his snowman."
+    },
+    {
+      "id": "eval_pack_b_015",
+      "sentence": "The girl is making a snowman because she like to make a snow."
+    },
+    {
+      "id": "eval_pack_b_016",
+      "sentence": "The girl was almost to finish before he put in the next."
+    },
+    {
+      "id": "eval_pack_b_017",
+      "sentence": "The snowman was on then."
+    },
+    {
+      "id": "eval_pack_b_018",
+      "sentence": "The mouse was full because he was hungry."
+    },
+    {
+      "id": "eval_pack_b_019",
+      "sentence": "The mouse was hungry after before he before he eat."
+    },
+    {
+      "id": "eval_pack_b_020",
+      "sentence": "The mouse find the cheese after he eats."
+    },
+    {
+      "id": "eval_pack_b_021",
+      "sentence": "The mouse eats because he was hungry."
+    },
+    {
+      "id": "eval_pack_b_022",
+      "sentence": "The mouse was floor and he was full."
+    },
+    {
+      "id": "eval_pack_b_023",
+      "sentence": "The pumpkin was ready and decorate."
+    },
+    {
+      "id": "eval_pack_b_024",
+      "sentence": "He made the pumpkin before he before he done."
+    },
+    {
+      "id": "eval_pack_b_025",
+      "sentence": "He was making the eyes and and and after the mouth."
+    },
+    {
+      "id": "eval_pack_b_026",
+      "sentence": "The boy was the boy was was pulled the pumpkin in the mouth."
+    },
+    {
+      "id": "eval_pack_b_027",
+      "sentence": "Then he pulled the L."
+    },
+    {
+      "id": "eval_pack_b_028",
+      "sentence": "He pull the last one"
+    },
+    {
+      "id": "eval_pack_b_029",
+      "sentence": "After the pumpkin was done, he was ready."
+    },
+    {
+      "id": "eval_pack_b_030",
+      "sentence": "The boy blow his bubble then he was then he will after when no."
+    },
+    {
+      "id": "eval_pack_b_031",
+      "sentence": "When the boy was blow his bubble after after he blow."
+    },
+    {
+      "id": "eval_pack_b_032",
+      "sentence": "The boy got the bubble and when when he was when never mind."
+    },
+    {
+      "id": "eval_pack_b_033",
+      "sentence": "When the boy was see the bubble after he blow."
+    },
+    {
+      "id": "eval_pack_b_034",
+      "sentence": "The boy, the boy bubble, the sky before it went to the sky."
+    },
+    {
+      "id": "eval_pack_b_035",
+      "sentence": "When the clown set up when the clown was ready for the birthday party because could because it was someone's birthday."
+    },
+    {
+      "id": "eval_pack_b_036",
+      "sentence": "The clown was makeup before he go to the birthday party."
+    },
+    {
+      "id": "eval_pack_b_037",
+      "sentence": "The girl is planting the plant after he plants."
+    },
+    {
+      "id": "eval_pack_b_038",
+      "sentence": "The girl was putting seeds then then one when he will put a plants."
+    },
+    {
+      "id": "eval_pack_b_039",
+      "sentence": "The girl was watered the plant before he he will plant."
+    },
+    {
+      "id": "eval_pack_b_040",
+      "sentence": "The girl see the plant to grow up before then it why when it will grow up."
+    },
+    {
+      "id": "eval_pack_b_041",
+      "sentence": "The chicken is pop when when when the Boy see the chicken he found the egg and the chicken pop."
+    },
+    {
+      "id": "eval_pack_b_042",
+      "sentence": "He found the egg was crack and and it was about to come."
+    },
+    {
+      "id": "eval_pack_b_043",
+      "sentence": "He was about to come out."
+    },
+    {
+      "id": "eval_pack_b_044",
+      "sentence": "When the girl was eating a bread, when no"
+    },
+    {
+      "id": "eval_pack_b_045",
+      "sentence": "When the girl was taking the bread out before she was sitting."
+    },
+    {
+      "id": "eval_pack_b_046",
+      "sentence": "The girl is putting milk inside and ham when she was hungry when she's hungry."
+    },
+    {
+      "id": "eval_pack_b_047",
+      "sentence": "She he she put the bread inside when she eat."
+    },
+    {
+      "id": "eval_pack_b_048",
+      "sentence": "The girl was eating the bread before she eat."
+    },
+    {
+      "id": "eval_pack_b_049",
+      "sentence": "The boy blow no."
+    },
+    {
+      "id": "eval_pack_b_050",
+      "sentence": "The boy grab the bubble and blow and in the sky."
+    },
+    {
+      "id": "eval_pack_b_051",
+      "sentence": "The boy was blowing the bubble and the bubble pop."
+    },
+    {
+      "id": "eval_pack_b_052",
+      "sentence": "The boy is cooking pizza before it was ready."
+    },
+    {
+      "id": "eval_pack_b_053",
+      "sentence": "The boy put the oven at the pizza after after it was done."
+    },
+    {
+      "id": "eval_pack_b_054",
+      "sentence": "The girl is put water in the bucket before it and the dog was dirty."
+    },
+    {
+      "id": "eval_pack_b_055",
+      "sentence": "The girl is brushing a teeth before she brushes teeth."
+    },
+    {
+      "id": "eval_pack_b_056",
+      "sentence": "The dog no."
+    },
+    {
+      "id": "eval_pack_b_057",
+      "sentence": "The girl is watching the dog and clean."
+    },
+    {
+      "id": "eval_pack_b_058",
+      "sentence": "The chicken pop out before he's before it will pop."
+    },
+    {
+      "id": "eval_pack_b_059",
+      "sentence": "The clown was ready to get the party and and make a funny dance."
+    }
+  ],
+  "ground_truth": [
+    {
+      "id": "eval_pack_b_001",
+      "sentence": "The dog is dirty because he went in the mud.",
+      "classification": "Complex"
+    },
+    {
+      "id": "eval_pack_b_002",
+      "sentence": "The girl is putting the water because the dog was dirty.",
+      "classification": "Complex"
+    },
+    {
+      "id": "eval_pack_b_003",
+      "sentence": "She washed the dog and cleaned himself no, cleaned the dog.",
+      "classification": "Compound"
+    },
+    {
+      "id": "eval_pack_b_004",
+      "sentence": "The dog was clean and no mud.",
+      "classification": "Compound"
+    },
+    {
+      "id": "eval_pack_b_005",
+      "sentence": "The bear no the bees chase the bear because he touched the honey.",
+      "classification": "Complex"
+    },
+    {
+      "id": "eval_pack_b_006",
+      "sentence": "The bear see the bees because he wants to see it.",
+      "classification": "Complex"
+    },
+    {
+      "id": "eval_pack_b_007",
+      "sentence": "The bear climb and and the bee.",
+      "classification": "Incomplete"
+    },
+    {
+      "id": "eval_pack_b_008",
+      "sentence": "The bee eats the honey and he is hungry.",
+      "classification": "Compound"
+    },
+    {
+      "id": "eval_pack_b_009",
+      "sentence": "The bee chased the bear because he touched the honey.",
+      "classification": "Complex"
+    },
+    {
+      "id": "eval_pack_b_010",
+      "sentence": "The girl is teeth is clean because she brushes teeth.",
+      "classification": "Complex"
+    },
+    {
+      "id": "eval_pack_b_011",
+      "sentence": "The girl was brushing her teeth before he put his water.",
+      "classification": "Complex"
+    },
+    {
+      "id": "eval_pack_b_012",
+      "sentence": "The girl was clean and and brush his teeth.",
+      "classification": "Compound"
+    },
+    {
+      "id": "eval_pack_b_013",
+      "sentence": "The snowman was done because it was ready.",
+      "classification": "Complex"
+    },
+    {
+      "id": "eval_pack_b_014",
+      "sentence": "The girl is rolling a snowman after she put his snowman.",
+      "classification": "Complex"
+    },
+    {
+      "id": "eval_pack_b_015",
+      "sentence": "The girl is making a snowman because she like to make a snow.",
+      "classification": "Complex"
+    },
+    {
+      "id": "eval_pack_b_016",
+      "sentence": "The girl was almost to finish before he put in the next.",
+      "classification": "Complex"
+    },
+    {
+      "id": "eval_pack_b_017",
+      "sentence": "The snowman was on then.",
+      "classification": "Simple"
+    },
+    {
+      "id": "eval_pack_b_018",
+      "sentence": "The mouse was full because he was hungry.",
+      "classification": "Complex"
+    },
+    {
+      "id": "eval_pack_b_019",
+      "sentence": "The mouse was hungry after before he before he eat.",
+      "classification": "Simple"
+    },
+    {
+      "id": "eval_pack_b_020",
+      "sentence": "The mouse find the cheese after he eats.",
+      "classification": "Complex"
+    },
+    {
+      "id": "eval_pack_b_021",
+      "sentence": "The mouse eats because he was hungry.",
+      "classification": "Complex"
+    },
+    {
+      "id": "eval_pack_b_022",
+      "sentence": "The mouse was floor and he was full.",
+      "classification": "Simple"
+    },
+    {
+      "id": "eval_pack_b_023",
+      "sentence": "The pumpkin was ready and decorate.",
+      "classification": "Simple"
+    },
+    {
+      "id": "eval_pack_b_024",
+      "sentence": "He made the pumpkin before he before he done.",
+      "classification": "Simple"
+    },
+    {
+      "id": "eval_pack_b_025",
+      "sentence": "He was making the eyes and and and after the mouth.",
+      "classification": "Simple"
+    },
+    {
+      "id": "eval_pack_b_026",
+      "sentence": "The boy was the boy was was pulled the pumpkin in the mouth.",
+      "classification": "Simple"
+    },
+    {
+      "id": "eval_pack_b_027",
+      "sentence": "Then he pulled the L.",
+      "classification": "Simple"
+    },
+    {
+      "id": "eval_pack_b_028",
+      "sentence": "He pull the last one",
+      "classification": "Simple"
+    },
+    {
+      "id": "eval_pack_b_029",
+      "sentence": "After the pumpkin was done, he was ready.",
+      "classification": "Complex"
+    },
+    {
+      "id": "eval_pack_b_030",
+      "sentence": "The boy blow his bubble then he was then he will after when no.",
+      "classification": "Incomplete"
+    },
+    {
+      "id": "eval_pack_b_031",
+      "sentence": "When the boy was blow his bubble after after he blow.",
+      "classification": "Incomplete"
+    },
+    {
+      "id": "eval_pack_b_032",
+      "sentence": "The boy got the bubble and when when he was when never mind.",
+      "classification": "Simple"
+    },
+    {
+      "id": "eval_pack_b_033",
+      "sentence": "When the boy was see the bubble after he blow.",
+      "classification": "Incomplete"
+    },
+    {
+      "id": "eval_pack_b_034",
+      "sentence": "The boy, the boy bubble, the sky before it went to the sky.",
+      "classification": "Incomplete"
+    },
+    {
+      "id": "eval_pack_b_035",
+      "sentence": "When the clown set up when the clown was ready for the birthday party because could because it was someone's birthday.",
+      "classification": "Incomplete"
+    },
+    {
+      "id": "eval_pack_b_036",
+      "sentence": "The clown was makeup before he go to the birthday party.",
+      "classification": "Incomplete"
+    },
+    {
+      "id": "eval_pack_b_037",
+      "sentence": "The girl is planting the plant after he plants.",
+      "classification": "Simple"
+    },
+    {
+      "id": "eval_pack_b_038",
+      "sentence": "The girl was putting seeds then then one when he will put a plants.",
+      "classification": "Simple"
+    },
+    {
+      "id": "eval_pack_b_039",
+      "sentence": "The girl was watered the plant before he he will plant.",
+      "classification": "Incomplete"
+    },
+    {
+      "id": "eval_pack_b_040",
+      "sentence": "The girl see the plant to grow up before then it why when it will grow up.",
+      "classification": "Incomplete"
+    },
+    {
+      "id": "eval_pack_b_041",
+      "sentence": "The chicken is pop when when when the Boy see the chicken he found the egg and the chicken pop.",
+      "classification": "Simple"
+    },
+    {
+      "id": "eval_pack_b_042",
+      "sentence": "He found the egg was crack and and it was about to come.",
+      "classification": "Simple"
+    },
+    {
+      "id": "eval_pack_b_043",
+      "sentence": "He was about to come out.",
+      "classification": "Simple"
+    },
+    {
+      "id": "eval_pack_b_044",
+      "sentence": "When the girl was eating a bread, when no",
+      "classification": "Incomplete"
+    },
+    {
+      "id": "eval_pack_b_045",
+      "sentence": "When the girl was taking the bread out before she was sitting.",
+      "classification": "Incomplete"
+    },
+    {
+      "id": "eval_pack_b_046",
+      "sentence": "The girl is putting milk inside and ham when she was hungry when she's hungry.",
+      "classification": "Complex"
+    },
+    {
+      "id": "eval_pack_b_047",
+      "sentence": "She he she put the bread inside when she eat.",
+      "classification": "Incomplete"
+    },
+    {
+      "id": "eval_pack_b_048",
+      "sentence": "The girl was eating the bread before she eat.",
+      "classification": "Simple"
+    },
+    {
+      "id": "eval_pack_b_049",
+      "sentence": "The boy blow no.",
+      "classification": "Incomplete"
+    },
+    {
+      "id": "eval_pack_b_050",
+      "sentence": "The boy grab the bubble and blow and in the sky.",
+      "classification": "Compound"
+    },
+    {
+      "id": "eval_pack_b_051",
+      "sentence": "The boy was blowing the bubble and the bubble pop.",
+      "classification": "Simple"
+    },
+    {
+      "id": "eval_pack_b_052",
+      "sentence": "The boy is cooking pizza before it was ready.",
+      "classification": "Simple"
+    },
+    {
+      "id": "eval_pack_b_053",
+      "sentence": "The boy put the oven at the pizza after after it was done.",
+      "classification": "Incomplete"
+    },
+    {
+      "id": "eval_pack_b_054",
+      "sentence": "The girl is put water in the bucket before it and the dog was dirty.",
+      "classification": "Simple"
+    },
+    {
+      "id": "eval_pack_b_055",
+      "sentence": "The girl is brushing a teeth before she brushes teeth.",
+      "classification": "Complex"
+    },
+    {
+      "id": "eval_pack_b_056",
+      "sentence": "The dog no.",
+      "classification": "Incomplete"
+    },
+    {
+      "id": "eval_pack_b_057",
+      "sentence": "The girl is watching the dog and clean.",
+      "classification": "Simple"
+    },
+    {
+      "id": "eval_pack_b_058",
+      "sentence": "The chicken pop out before he's before it will pop.",
+      "classification": "Simple"
+    },
+    {
+      "id": "eval_pack_b_059",
+      "sentence": "The clown was ready to get the party and and make a funny dance.",
+      "classification": "Simple"
+    }
+  ]
+}

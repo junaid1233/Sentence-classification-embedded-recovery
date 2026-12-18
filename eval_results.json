@@ -1,0 +1,327 @@
+{
+  "results": [
+    {
+      "pack_id": "eval_pack_a",
+      "total": 15,
+      "correct": 8,
+      "accuracy": 0.5333333333333333,
+      "passed": false,
+      "threshold": 0.8,
+      "missing_ids": [],
+      "unknown_ids": [],
+      "errors": [
+        {
+          "id": "eval_pack_a_001",
+          "gold": "Simple",
+          "predicted": "Incomplete"
+        },
+        {
+          "id": "eval_pack_a_002",
+          "gold": "Compound",
+          "predicted": "Complex"
+        },
+        {
+          "id": "eval_pack_a_010",
+          "gold": "Complex",
+          "predicted": "Compound-complex"
+        },
+        {
+          "id": "eval_pack_a_011",
+          "gold": "Compound-complex",
+          "predicted": "Compound"
+        },
+        {
+          "id": "eval_pack_a_012",
+          "gold": "Compound-complex",
+          "predicted": "Complex"
+        },
+        {
+          "id": "eval_pack_a_014",
+          "gold": "Complex",
+          "predicted": "Simple"
+        },
+        {
+          "id": "eval_pack_a_015",
+          "gold": "Compound-complex",
+          "predicted": "Complex"
+        }
+      ],
+      "confusion": {
+        "Complex|Complex": 3,
+        "Complex|Compound-complex": 1,
+        "Complex|Simple": 1,
+        "Compound|Complex": 1,
+        "Compound-complex|Complex": 2,
+        "Compound-complex|Compound": 1,
+        "Compound-complex|Compound-complex": 3,
+        "Incomplete|Incomplete": 1,
+        "Simple|Incomplete": 1,
+        "Simple|Simple": 1
+      },
+      "embedded": {
+        "used": 3,
+        "correct": 1
+      }
+    },
+    {
+      "pack_id": "eval_pack_b",
+      "total": 59,
+      "correct": 35,
+      "accuracy": 0.5932203389830508,
+      "passed": false,
+      "threshold": 0.8,
+      "missing_ids": [],
+      "unknown_ids": [],
+      "errors": [
+        {
+          "id": "eval_pack_b_004",
+          "gold": "Compound",
+          "predicted": "Simple"
+        },
+        {
+          "id": "eval_pack_b_007",
+          "gold": "Incomplete",
+          "predicted": "Simple"
+        },
+        {
+          "id": "eval_pack_b_012",
+          "gold": "Compound",
+          "predicted": "Simple"
+        },
+        {
+          "id": "eval_pack_b_022",
+          "gold": "Simple",
+          "predicted": "Compound"
+        },
+        {
+          "id": "eval_pack_b_030",
+          "gold": "Incomplete",
+          "predicted": "Simple"
+        },
+        {
+          "id": "eval_pack_b_033",
+          "gold": "Incomplete",
+          "predicted": "Complex"
+        },
+        {
+          "id": "eval_pack_b_034",
+          "gold": "Incomplete",
+          "predicted": "Simple"
+        },
+        {
+          "id": "eval_pack_b_035",
+          "gold": "Incomplete",
+          "predicted": "Simple"
+        },
+        {
+          "id": "eval_pack_b_036",
+          "gold": "Incomplete",
+          "predicted": "Complex"
+        },
+        {
+          "id": "eval_pack_b_037",
+          "gold": "Simple",
+          "predicted": "Complex"
+        },
+        {
+          "id": "eval_pack_b_038",
+          "gold": "Simple",
+          "predicted": "Complex"
+        },
+        {
+          "id": "eval_pack_b_039",
+          "gold": "Incomplete",
+          "predicted": "Complex"
+        },
+        {
+          "id": "eval_pack_b_040",
+          "gold": "Incomplete",
+          "predicted": "Complex"
+        },
+        {
+          "id": "eval_pack_b_041",
+          "gold": "Simple",
+          "predicted": "Compound-complex"
+        },
+        {
+          "id": "eval_pack_b_042",
+          "gold": "Simple",
+          "predicted": "Compound-complex"
+        },
+        {
+          "id": "eval_pack_b_045",
+          "gold": "Incomplete",
+          "predicted": "Complex"
+        },
+        {
+          "id": "eval_pack_b_047",
+          "gold": "Incomplete",
+          "predicted": "Complex"
+        },
+        {
+          "id": "eval_pack_b_048",
+          "gold": "Simple",
+          "predicted": "Complex"
+        },
+        {
+          "id": "eval_pack_b_049",
+          "gold": "Incomplete",
+          "predicted": "Simple"
+        },
+        {
+          "id": "eval_pack_b_051",
+          "gold": "Simple",
+          "predicted": "Compound"
+        },
+        {
+          "id": "eval_pack_b_052",
+          "gold": "Simple",
+          "predicted": "Complex"
+        },
+        {
+          "id": "eval_pack_b_053",
+          "gold": "Incomplete",
+          "predicted": "Complex"
+        },
+        {
+          "id": "eval_pack_b_054",
+          "gold": "Simple",
+          "predicted": "Compound"
+        },
+        {
+          "id": "eval_pack_b_058",
+          "gold": "Simple",
+          "predicted": "Complex"
+        }
+      ],
+      "confusion": {
+        "Complex|Complex": 17,
+        "Compound|Compound": 3,
+        "Compound|Simple": 2,
+        "Incomplete|Complex": 7,
+        "Incomplete|Incomplete": 3,
+        "Incomplete|Simple": 5,
+        "Simple|Complex": 5,
+        "Simple|Compound": 3,
+        "Simple|Compound-complex": 2,
+        "Simple|Simple": 12
+      },
+      "embedded": {
+        "used": 9,
+        "correct": 4
+      }
+    },
+    {
+      "pack_id": "eval_pack_c",
+      "total": 51,
+      "correct": 35,
+      "accuracy": 0.6862745098039216,
+      "passed": false,
+      "threshold": 0.8,
+      "missing_ids": [],
+      "unknown_ids": [],
+      "errors": [
+        {
+          "id": "eval_pack_c_001",
+          "gold": "Complex",
+          "predicted": "Simple"
+        },
+        {
+          "id": "eval_pack_c_003",
+          "gold": "Complex",
+          "predicted": "Compound-complex"
+        },
+        {
+          "id": "eval_pack_c_006",
+          "gold": "Complex",
+          "predicted": "Compound-complex"
+        },
+        {
+          "id": "eval_pack_c_008",
+          "gold": "Simple",
+          "predicted": "Compound"
+        },
+        {
+          "id": "eval_pack_c_010",
+          "gold": "Complex",
+          "predicted": "Simple"
+        },
+        {
+          "id": "eval_pack_c_016",
+          "gold": "Complex",
+          "predicted": "Incomplete"
+        },
+        {
+          "id": "eval_pack_c_020",
+          "gold": "Incomplete",
+          "predicted": "Simple"
+        },
+        {
+          "id": "eval_pack_c_021",
+          "gold": "Simple",
+          "predicted": "Complex"
+        },
+        {
+          "id": "eval_pack_c_024",
+          "gold": "Simple",
+          "predicted": "Complex"
+        },
+        {
+          "id": "eval_pack_c_032",
+          "gold": "Complex",
+          "predicted": "Incomplete"
+        },
+        {
+          "id": "eval_pack_c_033",
+          "gold": "Complex",
+          "predicted": "Compound"
+        },
+        {
+          "id": "eval_pack_c_036",
+          "gold": "Compound",
+          "predicted": "Incomplete"
+        },
+        {
+          "id": "eval_pack_c_040",
+          "gold": "Simple",
+          "predicted": "Complex"
+        },
+        {
+          "id": "eval_pack_c_072",
+          "gold": "Compound-complex",
+          "predicted": "Complex"
+        },
+        {
+          "id": "eval_pack_c_080",
+          "gold": "Complex",
+          "predicted": "Simple"
+        },
+        {
+          "id": "eval_pack_c_081",
+          "gold": "Incomplete",
+          "predicted": "Simple"
+        }
+      ],
+      "confusion": {
+        "Complex|Complex": 4,
+        "Complex|Compound": 1,
+        "Complex|Compound-complex": 2,
+        "Complex|Incomplete": 2,
+        "Complex|Simple": 3,
+        "Compound|Compound": 3,
+        "Compound|Incomplete": 1,
+        "Compound-complex|Complex": 1,
+        "Compound-complex|Compound-complex": 6,
+        "Incomplete|Incomplete": 6,
+        "Incomplete|Simple": 2,
+        "Simple|Complex": 3,
+        "Simple|Compound": 1,
+        "Simple|Simple": 16
+      },
+      "embedded": {
+        "used": 13,
+        "correct": 6
+      }
+    }
+  ]
+}

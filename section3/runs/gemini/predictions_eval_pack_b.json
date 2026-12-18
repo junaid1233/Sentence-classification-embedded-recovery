@@ -1,0 +1,607 @@
+[
+  {
+    "id": "eval_pack_b_001",
+    "sentence": "The dog is dirty because he went in the mud.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_002",
+    "sentence": "The girl is putting the water because the dog was dirty.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_003",
+    "sentence": "She washed the dog and cleaned himself no, cleaned the dog.",
+    "final_classification": "Compound",
+    "classifier_classification": "Compound",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_004",
+    "sentence": "The dog was clean and no mud.",
+    "final_classification": "Incomplete",
+    "classifier_classification": "Incomplete",
+    "embedded_used": true,
+    "agent_path": [
+      "classifier",
+      "embedded"
+    ]
+  },
+  {
+    "id": "eval_pack_b_005",
+    "sentence": "The bear no the bees chase the bear because he touched the honey.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_006",
+    "sentence": "The bear see the bees because he wants to see it.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_007",
+    "sentence": "The bear climb and and the bee.",
+    "final_classification": "Incomplete",
+    "classifier_classification": "Incomplete",
+    "embedded_used": true,
+    "agent_path": [
+      "classifier",
+      "embedded"
+    ]
+  },
+  {
+    "id": "eval_pack_b_008",
+    "sentence": "The bee eats the honey and he is hungry.",
+    "final_classification": "Compound",
+    "classifier_classification": "Compound",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_009",
+    "sentence": "The bee chased the bear because he touched the honey.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_010",
+    "sentence": "The girl is teeth is clean because she brushes teeth.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_011",
+    "sentence": "The girl was brushing her teeth before he put his water.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_012",
+    "sentence": "The girl was clean and and brush his teeth.",
+    "final_classification": "Compound",
+    "classifier_classification": "Compound",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_013",
+    "sentence": "The snowman was done because it was ready.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_014",
+    "sentence": "The girl is rolling a snowman after she put his snowman.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_015",
+    "sentence": "The girl is making a snowman because she like to make a snow.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_016",
+    "sentence": "The girl was almost to finish before he put in the next.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_017",
+    "sentence": "The snowman was on then.",
+    "final_classification": "Simple",
+    "classifier_classification": "Simple",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_018",
+    "sentence": "The mouse was full because he was hungry.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_019",
+    "sentence": "The mouse was hungry after before he before he eat.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_020",
+    "sentence": "The mouse find the cheese after he eats.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_021",
+    "sentence": "The mouse eats because he was hungry.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_022",
+    "sentence": "The mouse was floor and he was full.",
+    "final_classification": "Compound",
+    "classifier_classification": "Compound",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_023",
+    "sentence": "The pumpkin was ready and decorate.",
+    "final_classification": "Compound",
+    "classifier_classification": "Compound",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_024",
+    "sentence": "He made the pumpkin before he before he done.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_025",
+    "sentence": "He was making the eyes and and and after the mouth.",
+    "final_classification": "Simple",
+    "classifier_classification": "Simple",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_026",
+    "sentence": "The boy was the boy was was pulled the pumpkin in the mouth.",
+    "final_classification": "Simple",
+    "classifier_classification": "Simple",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_027",
+    "sentence": "Then he pulled the L.",
+    "final_classification": "Simple",
+    "classifier_classification": "Simple",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_028",
+    "sentence": "He pull the last one",
+    "final_classification": "Simple",
+    "classifier_classification": "Simple",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_029",
+    "sentence": "After the pumpkin was done, he was ready.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_030",
+    "sentence": "The boy blow his bubble then he was then he will after when no.",
+    "final_classification": "Incomplete",
+    "classifier_classification": "Incomplete",
+    "embedded_used": true,
+    "agent_path": [
+      "classifier",
+      "embedded"
+    ]
+  },
+  {
+    "id": "eval_pack_b_031",
+    "sentence": "When the boy was blow his bubble after after he blow.",
+    "final_classification": "Incomplete",
+    "classifier_classification": "Incomplete",
+    "embedded_used": true,
+    "agent_path": [
+      "classifier",
+      "embedded"
+    ]
+  },
+  {
+    "id": "eval_pack_b_032",
+    "sentence": "The boy got the bubble and when when he was when never mind.",
+    "final_classification": "Simple",
+    "classifier_classification": "Incomplete",
+    "embedded_used": true,
+    "agent_path": [
+      "classifier",
+      "embedded"
+    ]
+  },
+  {
+    "id": "eval_pack_b_033",
+    "sentence": "When the boy was see the bubble after he blow.",
+    "final_classification": "Incomplete",
+    "classifier_classification": "Incomplete",
+    "embedded_used": true,
+    "agent_path": [
+      "classifier",
+      "embedded"
+    ]
+  },
+  {
+    "id": "eval_pack_b_034",
+    "sentence": "The boy, the boy bubble, the sky before it went to the sky.",
+    "final_classification": "Incomplete",
+    "classifier_classification": "Incomplete",
+    "embedded_used": true,
+    "agent_path": [
+      "classifier",
+      "embedded"
+    ]
+  },
+  {
+    "id": "eval_pack_b_035",
+    "sentence": "When the clown set up when the clown was ready for the birthday party because could because it was someone's birthday.",
+    "final_classification": "Incomplete",
+    "classifier_classification": "Incomplete",
+    "embedded_used": true,
+    "agent_path": [
+      "classifier",
+      "embedded"
+    ]
+  },
+  {
+    "id": "eval_pack_b_036",
+    "sentence": "The clown was makeup before he go to the birthday party.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_037",
+    "sentence": "The girl is planting the plant after he plants.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_038",
+    "sentence": "The girl was putting seeds then then one when he will put a plants.",
+    "final_classification": "Simple",
+    "classifier_classification": "Incomplete",
+    "embedded_used": true,
+    "agent_path": [
+      "classifier",
+      "embedded"
+    ]
+  },
+  {
+    "id": "eval_pack_b_039",
+    "sentence": "The girl was watered the plant before he he will plant.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_040",
+    "sentence": "The girl see the plant to grow up before then it why when it will grow up.",
+    "final_classification": "Incomplete",
+    "classifier_classification": "Incomplete",
+    "embedded_used": true,
+    "agent_path": [
+      "classifier",
+      "embedded"
+    ]
+  },
+  {
+    "id": "eval_pack_b_041",
+    "sentence": "The chicken is pop when when when the Boy see the chicken he found the egg and the chicken pop.",
+    "final_classification": "Compound-complex",
+    "classifier_classification": "Compound-complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_042",
+    "sentence": "He found the egg was crack and and it was about to come.",
+    "final_classification": "Compound",
+    "classifier_classification": "Compound",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_043",
+    "sentence": "He was about to come out.",
+    "final_classification": "Simple",
+    "classifier_classification": "Simple",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_044",
+    "sentence": "When the girl was eating a bread, when no",
+    "final_classification": "Incomplete",
+    "classifier_classification": "Incomplete",
+    "embedded_used": true,
+    "agent_path": [
+      "classifier",
+      "embedded"
+    ]
+  },
+  {
+    "id": "eval_pack_b_045",
+    "sentence": "When the girl was taking the bread out before she was sitting.",
+    "final_classification": "Incomplete",
+    "classifier_classification": "Incomplete",
+    "embedded_used": true,
+    "agent_path": [
+      "classifier",
+      "embedded"
+    ]
+  },
+  {
+    "id": "eval_pack_b_046",
+    "sentence": "The girl is putting milk inside and ham when she was hungry when she's hungry.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_047",
+    "sentence": "She he she put the bread inside when she eat.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_048",
+    "sentence": "The girl was eating the bread before she eat.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_049",
+    "sentence": "The boy blow no.",
+    "final_classification": "Incomplete",
+    "classifier_classification": "Incomplete",
+    "embedded_used": true,
+    "agent_path": [
+      "classifier",
+      "embedded"
+    ]
+  },
+  {
+    "id": "eval_pack_b_050",
+    "sentence": "The boy grab the bubble and blow and in the sky.",
+    "final_classification": "Compound",
+    "classifier_classification": "Compound",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_051",
+    "sentence": "The boy was blowing the bubble and the bubble pop.",
+    "final_classification": "Compound",
+    "classifier_classification": "Compound",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_052",
+    "sentence": "The boy is cooking pizza before it was ready.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_053",
+    "sentence": "The boy put the oven at the pizza after after it was done.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_054",
+    "sentence": "The girl is put water in the bucket before it and the dog was dirty.",
+    "final_classification": "Compound",
+    "classifier_classification": "Compound",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_055",
+    "sentence": "The girl is brushing a teeth before she brushes teeth.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_056",
+    "sentence": "The dog no.",
+    "final_classification": "Incomplete",
+    "classifier_classification": "Incomplete",
+    "embedded_used": true,
+    "agent_path": [
+      "classifier",
+      "embedded"
+    ]
+  },
+  {
+    "id": "eval_pack_b_057",
+    "sentence": "The girl is watching the dog and clean.",
+    "final_classification": "Incomplete",
+    "classifier_classification": "Incomplete",
+    "embedded_used": true,
+    "agent_path": [
+      "classifier",
+      "embedded"
+    ]
+  },
+  {
+    "id": "eval_pack_b_058",
+    "sentence": "The chicken pop out before he's before it will pop.",
+    "final_classification": "Complex",
+    "classifier_classification": "Complex",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  },
+  {
+    "id": "eval_pack_b_059",
+    "sentence": "The clown was ready to get the party and and make a funny dance.",
+    "final_classification": "Simple",
+    "classifier_classification": "Simple",
+    "embedded_used": false,
+    "agent_path": [
+      "classifier"
+    ]
+  }
+]

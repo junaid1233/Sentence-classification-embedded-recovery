@@ -1,0 +1,283 @@
+{
+  "results": [
+    {
+      "pack_id": "eval_pack_a",
+      "total": 15,
+      "correct": 8,
+      "accuracy": 0.5333333333333333,
+      "passed": false,
+      "threshold": 0.8,
+      "missing_ids": [],
+      "unknown_ids": [],
+      "errors": [
+        {
+          "id": "eval_pack_a_001",
+          "gold": "Simple",
+          "predicted": "Incomplete"
+        },
+        {
+          "id": "eval_pack_a_006",
+          "gold": "Compound-complex",
+          "predicted": "Compound"
+        },
+        {
+          "id": "eval_pack_a_008",
+          "gold": "Complex",
+          "predicted": "Incomplete"
+        },
+        {
+          "id": "eval_pack_a_011",
+          "gold": "Compound-complex",
+          "predicted": "Compound"
+        },
+        {
+          "id": "eval_pack_a_012",
+          "gold": "Compound-complex",
+          "predicted": "Complex"
+        },
+        {
+          "id": "eval_pack_a_014",
+          "gold": "Complex",
+          "predicted": "Incomplete"
+        },
+        {
+          "id": "eval_pack_a_015",
+          "gold": "Compound-complex",
+          "predicted": "Complex"
+        }
+      ],
+      "confusion": {
+        "Complex|Complex": 3,
+        "Complex|Incomplete": 2,
+        "Compound|Compound": 1,
+        "Compound-complex|Complex": 2,
+        "Compound-complex|Compound": 2,
+        "Compound-complex|Compound-complex": 2,
+        "Incomplete|Incomplete": 1,
+        "Simple|Incomplete": 1,
+        "Simple|Simple": 1
+      },
+      "embedded": {
+        "used": 4,
+        "correct": 1
+      }
+    },
+    {
+      "pack_id": "eval_pack_b",
+      "total": 59,
+      "correct": 41,
+      "accuracy": 0.6949152542372882,
+      "passed": false,
+      "threshold": 0.8,
+      "missing_ids": [],
+      "unknown_ids": [],
+      "errors": [
+        {
+          "id": "eval_pack_b_004",
+          "gold": "Compound",
+          "predicted": "Incomplete"
+        },
+        {
+          "id": "eval_pack_b_019",
+          "gold": "Simple",
+          "predicted": "Complex"
+        },
+        {
+          "id": "eval_pack_b_022",
+          "gold": "Simple",
+          "predicted": "Compound"
+        },
+        {
+          "id": "eval_pack_b_023",
+          "gold": "Simple",
+          "predicted": "Compound"
+        },
+        {
+          "id": "eval_pack_b_024",
+          "gold": "Simple",
+          "predicted": "Complex"
+        },
+        {
+          "id": "eval_pack_b_036",
+          "gold": "Incomplete",
+          "predicted": "Complex"
+        },
+        {
+          "id": "eval_pack_b_037",
+          "gold": "Simple",
+          "predicted": "Complex"
+        },
+        {
+          "id": "eval_pack_b_039",
+          "gold": "Incomplete",
+          "predicted": "Complex"
+        },
+        {
+          "id": "eval_pack_b_041",
+          "gold": "Simple",
+          "predicted": "Compound-complex"
+        },
+        {
+          "id": "eval_pack_b_042",
+          "gold": "Simple",
+          "predicted": "Compound"
+        },
+        {
+          "id": "eval_pack_b_047",
+          "gold": "Incomplete",
+          "predicted": "Complex"
+        },
+        {
+          "id": "eval_pack_b_048",
+          "gold": "Simple",
+          "predicted": "Complex"
+        },
+        {
+          "id": "eval_pack_b_051",
+          "gold": "Simple",
+          "predicted": "Compound"
+        },
+        {
+          "id": "eval_pack_b_052",
+          "gold": "Simple",
+          "predicted": "Complex"
+        },
+        {
+          "id": "eval_pack_b_053",
+          "gold": "Incomplete",
+          "predicted": "Complex"
+        },
+        {
+          "id": "eval_pack_b_054",
+          "gold": "Simple",
+          "predicted": "Compound"
+        },
+        {
+          "id": "eval_pack_b_057",
+          "gold": "Simple",
+          "predicted": "Incomplete"
+        },
+        {
+          "id": "eval_pack_b_058",
+          "gold": "Simple",
+          "predicted": "Complex"
+        }
+      ],
+      "confusion": {
+        "Complex|Complex": 17,
+        "Compound|Compound": 4,
+        "Compound|Incomplete": 1,
+        "Incomplete|Complex": 4,
+        "Incomplete|Incomplete": 11,
+        "Simple|Complex": 6,
+        "Simple|Compound": 5,
+        "Simple|Compound-complex": 1,
+        "Simple|Incomplete": 1,
+        "Simple|Simple": 9
+      },
+      "embedded": {
+        "used": 15,
+        "correct": 13
+      }
+    },
+    {
+      "pack_id": "eval_pack_c",
+      "total": 51,
+      "correct": 37,
+      "accuracy": 0.7254901960784313,
+      "passed": false,
+      "threshold": 0.8,
+      "missing_ids": [],
+      "unknown_ids": [],
+      "errors": [
+        {
+          "id": "eval_pack_c_002",
+          "gold": "Compound-complex",
+          "predicted": "Complex"
+        },
+        {
+          "id": "eval_pack_c_004",
+          "gold": "Compound-complex",
+          "predicted": "Complex"
+        },
+        {
+          "id": "eval_pack_c_008",
+          "gold": "Simple",
+          "predicted": "Compound"
+        },
+        {
+          "id": "eval_pack_c_010",
+          "gold": "Complex",
+          "predicted": "Simple"
+        },
+        {
+          "id": "eval_pack_c_020",
+          "gold": "Incomplete",
+          "predicted": "Simple"
+        },
+        {
+          "id": "eval_pack_c_021",
+          "gold": "Simple",
+          "predicted": "Complex"
+        },
+        {
+          "id": "eval_pack_c_024",
+          "gold": "Simple",
+          "predicted": "Complex"
+        },
+        {
+          "id": "eval_pack_c_027",
+          "gold": "Compound-complex",
+          "predicted": "Complex"
+        },
+        {
+          "id": "eval_pack_c_029",
+          "gold": "Compound-complex",
+          "predicted": "Complex"
+        },
+        {
+          "id": "eval_pack_c_035",
+          "gold": "Compound",
+          "predicted": "Simple"
+        },
+        {
+          "id": "eval_pack_c_036",
+          "gold": "Compound",
+          "predicted": "Simple"
+        },
+        {
+          "id": "eval_pack_c_040",
+          "gold": "Simple",
+          "predicted": "Complex"
+        },
+        {
+          "id": "eval_pack_c_072",
+          "gold": "Compound-complex",
+          "predicted": "Complex"
+        },
+        {
+          "id": "eval_pack_c_079",
+          "gold": "Simple",
+          "predicted": "Complex"
+        }
+      ],
+      "confusion": {
+        "Complex|Complex": 11,
+        "Complex|Simple": 1,
+        "Compound|Compound": 2,
+        "Compound|Simple": 2,
+        "Compound-complex|Complex": 5,
+        "Compound-complex|Compound-complex": 2,
+        "Incomplete|Incomplete": 7,
+        "Incomplete|Simple": 1,
+        "Simple|Complex": 4,
+        "Simple|Compound": 1,
+        "Simple|Simple": 15
+      },
+      "embedded": {
+        "used": 8,
+        "correct": 7
+      }
+    }
+  ]
+}
