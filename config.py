@@ -75,8 +75,8 @@ PASS_THRESHOLD = 0.80  # every pack must reach this accuracy
 # To switch provider, change MODEL_PROVIDER and MODEL below (and install that provider's
 # langchain package). Keep MIN_INTERVAL within the provider's rate limits.
 
-MODEL_PROVIDER = "groq"  # passed to init_chat_model(model_provider=...)
-MODEL = "openai/gpt-oss-120b"
+MODEL_PROVIDER = "google_genai"  # passed to init_chat_model(model_provider=...)
+MODEL = "gemini-3.5-flash-lite"
 
 # Name of the environment variable holding the API key, per provider.
 API_KEY_ENV_BY_PROVIDER = {
@@ -85,9 +85,9 @@ API_KEY_ENV_BY_PROVIDER = {
 }
 ENV_API_KEY = API_KEY_ENV_BY_PROVIDER[MODEL_PROVIDER]
 MAX_TOKENS = 10_000  # generated tokens per call (includes a reasoning model's thinking)
-# Pause between requests. 7 s = at most 8 requests per minute, which stays under a
-# 10-requests-per-minute limit; tune it to your provider's per-minute and per-day limits.
-MIN_INTERVAL = 7.0
+# Pause between requests. 5 s = at most 12 requests per minute, which stays under a
+# 15-requests-per-minute limit; tune it to your provider's per-minute and per-day limits.
+MIN_INTERVAL = 5.0
 LLM_TEMPERATURE = 0
 LLM_CLIENT_MAX_RETRIES = 0  # 429 backoff is done by the orchestrator, not the client
 
