@@ -44,33 +44,28 @@ from typing import Any, Callable, TypedDict
 from langgraph.graph import END, START, StateGraph
 
 # --------------------------------------------------------------------------- #
-# Labels
+# Settings (all defined in config.py)
 # --------------------------------------------------------------------------- #
 
-SIMPLE = "Simple"
-COMPOUND = "Compound"
-COMPLEX = "Complex"
-COMPOUND_COMPLEX = "Compound-complex"
-INCOMPLETE = "Incomplete"
-
-LABELS = (SIMPLE, COMPOUND, COMPLEX, COMPOUND_COMPLEX, INCOMPLETE)
-COMPLETE_LABELS = (SIMPLE, COMPOUND, COMPLEX, COMPOUND_COMPLEX)
-
-# Higher number = more complex (used when several embedded clauses compete).
-COMPLEXITY_RANK = {SIMPLE: 1, COMPOUND: 2, COMPLEX: 3, COMPOUND_COMPLEX: 4}
+from config import (  # noqa: E402
+    BASE_DELAY as DEFAULT_BASE_DELAY,
+    BATCH_SIZE as DEFAULT_BATCH_SIZE,
+    COMPLETE_LABELS,
+    COMPLEXITY_RANK,
+    COMPLEX,
+    COMPOUND,
+    COMPOUND_COMPLEX,
+    INCOMPLETE,
+    LABELS,
+    MAX_EMBEDDED_ATTEMPTS as DEFAULT_MAX_EMBEDDED_ATTEMPTS,
+    MAX_MISSING_ATTEMPTS as DEFAULT_MAX_MISSING_ATTEMPTS,
+    MAX_RETRIES_429 as DEFAULT_MAX_RETRIES_429,
+    MAX_WORKERS as DEFAULT_MAX_WORKERS,
+    REQUIRE_VERBATIM as DEFAULT_REQUIRE_VERBATIM,
+    SIMPLE,
+)
 
 _LABEL_LOOKUP = {label.lower(): label for label in LABELS}
-
-# --------------------------------------------------------------------------- #
-# Defaults
-# --------------------------------------------------------------------------- #
-
-DEFAULT_BATCH_SIZE = 10
-DEFAULT_MAX_WORKERS = 4
-DEFAULT_MAX_RETRIES_429 = 5  # retries after the first attempt
-DEFAULT_BASE_DELAY = 1.0  # seconds: 1, 2, 4, 8, 16 ...
-DEFAULT_MAX_MISSING_ATTEMPTS = 3  # single-utterance re-submits per missing id
-DEFAULT_MAX_EMBEDDED_ATTEMPTS = 2  # tries per Incomplete utterance on bad output
 
 
 class ClassificationError(RuntimeError):
@@ -102,7 +97,7 @@ def is_rate_limit_error(exc: BaseException) -> bool:
     """True for an HTTP 429 style error (``status_code`` on the error or its response)."""
     if isinstance(exc, RateLimitError):
         return True
-    if getattr(exc, "status_code", None) == 429:
+    if getattr(exc, "status_code", None) == 429 or getattr(exc, "code", None) == 429:
         return True
     response = getattr(exc, "response", None)
     return getattr(response, "status_code", None) == 429
@@ -236,7 +231,7 @@ def classify_utterances(
     sleep_fn: Callable[[float], None] = time.sleep,
     max_missing_attempts: int = DEFAULT_MAX_MISSING_ATTEMPTS,
     max_embedded_attempts: int = DEFAULT_MAX_EMBEDDED_ATTEMPTS,
-    require_verbatim: bool = True,
+    require_verbatim: bool = DEFAULT_REQUIRE_VERBATIM,
 ) -> list[dict]:
     """
     Returns list of {

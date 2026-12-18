@@ -18,7 +18,9 @@ What the framework does **not** do for us (deliberately written by hand, so it i
 - Batching, thread pool, and re-submitting missing ids.
 - The deterministic merge (`merge_label`) and the 1:1 coverage check.
 
-No LangChain chains, agents, or LangSmith tracing are used or required. The LLM calls live behind the two injected functions, so the orchestrator does not depend on any model provider and the tests need no API key.
+All settings (labels, complexity ranking, batch size, workers, retry and backoff limits, prompt paths, model, token limit, request pacing, pass threshold) live in [`config.py`](../config.py); the other modules import them from there.
+
+Beyond the LangChain model wrapper used in `llm_agents.py`, no LangChain chains, agents, or LangSmith tracing are used or required. The LLM calls live behind the two injected functions, so the orchestrator does not depend on any model provider and the tests need no API key.
 
 ## 2. How routing is enforced
 
